@@ -1,0 +1,11 @@
+{
+  "name": "plugin-portfolio-coach",
+  "displayName": "Plugin Portfolio Coach",
+  "version": "1.0.0",
+  "description": "Review your Claude plugin or MCP server for token efficiency, auth and security, protocol design and reliability, then turn verified results into resume bullets.",
+  "author": { "name": "YOUR_NAME" },
+  "homepage": "https://github.com/YOUR_GITHUB/plugin-portfolio-coach",
+  "repository": "https://github.com/YOUR_GITHUB/plugin-portfolio-coach",
+  "license": "MIT",
+  "keywords": ["mcp", "plugin-review", "context-optimization", "token-usage", "oauth", "security", "json-rpc", "resume", "ai-infrastructure", "software-engineering"]
+}

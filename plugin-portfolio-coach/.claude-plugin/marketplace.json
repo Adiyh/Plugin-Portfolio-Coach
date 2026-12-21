@@ -1,0 +1,6 @@
+{
+  "name": "YOUR_GITHUB-plugins",
+  "description": "Plugin and MCP server review tools",
+  "owner": { "name": "YOUR_NAME" },
+  "plugins": [ { "name": "plugin-portfolio-coach", "source": "./" } ]
+}
