@@ -8,8 +8,8 @@ Review a Claude plugin or MCP server for context and token efficiency, authentic
 - "Write resume bullets for this plugin using only what the code shows."
 
 ## Install in Claude Code
-    claude plugin marketplace add YOUR_GITHUB/plugin-portfolio-coach
-    claude plugin install plugin-portfolio-coach@YOUR_GITHUB-plugins
+    claude plugin marketplace add Adiyh/Plugin-Portfolio-Coach
+    claude plugin install plugin-portfolio-coach@adiyh-plugins
 
 ## Privacy
 The plugin is instructions only. It has no server, scripts or connectors and does not itself collect or send data.

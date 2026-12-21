@@ -1,6 +1,6 @@
 {
-  "name": "YOUR_GITHUB-plugins",
+  "name": "adiyh-plugins",
   "description": "Plugin and MCP server review tools",
-  "owner": { "name": "YOUR_NAME" },
+  "owner": { "name": "Adiyh" },
   "plugins": [ { "name": "plugin-portfolio-coach", "source": "./" } ]
 }
